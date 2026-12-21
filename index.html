@@ -1,13 +1,172 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="refresh" content="0; url=PASTE_YOUR_NEW_CANVA_LINK_HERE">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kowsi Creative Studio</title>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background: #FAF7F2; color: #2D2D2D; line-height: 1.6; }
+    h1, h2, h3 { font-family: 'Playfair Display', serif; color: #4A0E1C; }
+    
+    /* Navbar */
+    nav { background: #FFFFFF; padding: 16px 6%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; border-bottom: 1px solid #EAE0D5; }
+    .brand { font-family: 'Playfair Display', serif; font-size: 1.3rem; font-weight: 700; color: #4A0E1C; text-decoration: none; }
+    .nav-links a { margin-left: 20px; text-decoration: none; color: #2D2D2D; font-weight: 500; font-size: 0.95rem; }
+    .nav-links a:hover { color: #C59B27; }
+
+    /* Hero */
+    .hero { text-align: center; padding: 80px 6% 70px; background: linear-gradient(180deg, #FFFDF9 0%, #F2ECE1 100%); border-bottom: 1px solid #EAE0D5; }
+    .badge { display: inline-block; padding: 6px 16px; border: 1.5px solid #C59B27; border-radius: 50px; color: #4A0E1C; font-size: 0.85rem; font-weight: 600; margin-bottom: 18px; background: #FFFFFF; }
+    .hero h1 { font-size: 2.6rem; margin-bottom: 14px; }
+    .hero p { max-width: 620px; margin: 0 auto 28px; color: #555; font-size: 1.05rem; }
+    .btn { display: inline-block; padding: 13px 28px; background: #4A0E1C; color: #FFFFFF; text-decoration: none; border-radius: 8px; font-weight: 600; margin: 6px; transition: 0.2s; }
+    .btn:hover { background: #681629; }
+    .btn-outline { background: #FFFFFF; color: #4A0E1C; border: 1.5px solid #4A0E1C; }
+
+    /* Sections */
+    section { padding: 65px 6%; max-width: 1150px; margin: auto; }
+    .section-title { text-align: center; font-size: 2rem; margin-bottom: 10px; }
+    .section-sub { text-align: center; color: #666; margin-bottom: 42px; }
+
+    /* Cards Grid */
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 24px; }
+    .card { background: #FFFFFF; padding: 28px; border-radius: 14px; border: 1px solid #EAE0D5; box-shadow: 0 4px 16px rgba(0,0,0,0.03); }
+    .card h3 { font-size: 1.3rem; margin-bottom: 10px; }
+    .card p { color: #555; font-size: 0.95rem; margin-bottom: 12px; }
+    .card ul { padding-left: 18px; color: #444; font-size: 0.9rem; }
+    .card ul li { margin-bottom: 6px; }
+    .tag { display: inline-block; background: #FDF6E2; color: #9A7411; font-size: 0.75rem; font-weight: 600; padding: 4px 10px; border-radius: 6px; margin-bottom: 10px; border: 1px solid #EBD79C; }
+
+    /* About */
+    .about-box { background: #FFFFFF; padding: 36px; border-radius: 16px; border: 1px solid #EAE0D5; }
+    .about-box p { margin-bottom: 14px; color: #444; }
+
+    /* Contact & Footer */
+    .contact { text-align: center; background: #4A0E1C; color: #FFFFFF; border-radius: 18px; padding: 55px 6%; margin-bottom: 50px; }
+    .contact h2 { color: #FFFFFF; margin-bottom: 12px; }
+    .contact p { color: #F2ECE1; margin-bottom: 24px; }
+    .contact .btn { background: #C59B27; color: #2D0911; }
+    footer { text-align: center; padding: 24px; color: #666; font-size: 0.9rem; border-top: 1px solid #EAE0D5; }
+
+    /* Floating WhatsApp */
+    .wa-float { position: fixed; bottom: 22px; right: 22px; background: #25D366; color: #FFFFFF; padding: 13px 20px; border-radius: 50px; text-decoration: none; font-weight: 600; box-shadow: 0 6px 18px rgba(0,0,0,0.18); z-index: 200; font-size: 0.95rem; }
+
+    @media (max-width: 650px) {
+      .hero h1 { font-size: 2rem; }
+      .nav-links { display: none; }
+    }
+  </style>
 </head>
 <body>
-  <p>Redirecting to <a href="https://canva.link/4jdbvve42562zyj">Kowsi Creative Studio</a>...</p>
+
+  <nav>
+    <a href="#" class="brand">Kowsi Creative Studio</a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <div class="badge">Creative Designs • Unique Ideas • Rajapalayam</div>
+    <h1>Kowsi Creative Studio</h1>
+    <p>Helping brands, sweet shops, and businesses stand out with custom packaging, logos, invitations, book covers, and creative branding.</p>
+    <a href="https://wa.me" target="_blank" class="btn">Chat on WhatsApp</a>
+    <a href="#services" class="btn btn-outline">Explore Services</a>
+  </div>
+
+  <section id="services">
+    <h2 class="section-title">Our Services</h2>
+    <p class="section-sub">Creative solutions to bring your ideas to life.</p>
+    <div class="grid">
+      <div class="card">
+        <span class="tag">Featured</span>
+        <h3>Packaging & Label Design</h3>
+        <p>Make your products stand out on the shelf and during festive seasons with custom packaging.</p>
+        <ul>
+          <li>Sweet & Bakery Box Designs (Regular & Festive)</li>
+          <li>Product Labels & Jar Stickers</li>
+          <li>Gift Boxes & Custom Pouches</li>
+          <li>Print-Ready Files + 3D Mockup Previews</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Logo & Brand Identity</h3>
+        <p>Memorable, clean, and timeless logos tailored to reflect your business values and heritage.</p>
+        <ul>
+          <li>Custom Brand Logos</li>
+          <li>Color Palette & Typography Guide</li>
+          <li>Social Media Profile Branding</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Wedding & Event Invitations</h3>
+        <p>Traditional and modern digital & print invitations crafted for your special occasions.</p>
+        <ul>
+          <li>Wedding & Engagement E-Invites</li>
+          <li>Housewarming & Birthday Cards</li>
+          <li>Festive & Corporate Event Invites</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Book Covers & Coloring Books</h3>
+        <p>Eye-catching covers and custom illustrations for authors and publishers.</p>
+        <ul>
+          <li>E-Book & Paperback Covers</li>
+          <li>Children's Coloring & Activity Books</li>
+          <li>Custom Doodle & Line Art</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Menus & Presentations</h3>
+        <p>Clean, structured layouts that communicate your offerings clearly.</p>
+        <ul>
+          <li>Restaurant & Cafe Menu Cards</li>
+          <li>Business Pitch Decks & Presentations</li>
+          <li>Brochures & Flyers</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Social Media Design</h3>
+        <p>Scroll-stopping posts and festive creatives to grow your online presence.</p>
+        <ul>
+          <li>Instagram Posts & Carousels</li>
+          <li>Festive Offer Banners</li>
+          <li>Story Highlights & Templates</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">About the Studio</h2>
+    <p class="section-sub">Founded by Kowshiga in Rajapalayam</p>
+    <div class="about-box">
+      <p><strong>Welcome to Kowsi Creative Studio!</strong> We are a creative design studio focused on crafting clean, eye-catching, and meaningful designs for growing brands and businesses.</p>
+      <p>Whether you need festive sweet box packaging, a brand-new logo, custom invitations, or book illustrations, every project is created with attention to detail, fast turnaround, and print-ready precision.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <h2>Let's Work Together</h2>
+      <p>Have a packaging, logo, or design project in mind? Reach out directly on WhatsApp or Instagram.</p>
+      <a href="https://wa.me" target="_blank" class="btn">WhatsApp: +91 63693 76604</a>
+      <a href="https://instagram.com" target="_blank" class="btn btn-outline">Instagram: @kowsi_creative_studio07</a>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Kowsi Creative Studio • Designed by Kowshiga • sivaramkowshiga2000@gmail.com
+  </footer>
+
+  <a href="https://wa.me" target="_blank" class="wa-float">💬 WhatsApp Me</a>
+
 </body>
 </html>
+
 
 
