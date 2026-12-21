@@ -9,49 +9,52 @@
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body { font-family: 'Plus Jakarta Sans', sans-serif; background: #FAF7F2; color: #2D2D2D; line-height: 1.6; }
     h1, h2, h3 { font-family: 'Playfair Display', serif; color: #4A0E1C; }
-    
+
     /* Navbar */
-    nav { background: #FFFFFF; padding: 16px 6%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; border-bottom: 1px solid #EAE0D5; }
-    .brand { font-family: 'Playfair Display', serif; font-size: 1.3rem; font-weight: 700; color: #4A0E1C; text-decoration: none; }
-    .nav-links a { margin-left: 20px; text-decoration: none; color: #2D2D2D; font-weight: 500; font-size: 0.95rem; }
+    nav { background: #FFFFFF; padding: 14px 6%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; border-bottom: 1px solid #EAE0D5; }
+    .brand { font-family: 'Playfair Display', serif; font-size: 1.25rem; font-weight: 700; color: #4A0E1C; text-decoration: none; }
+    .nav-links a { margin-left: 22px; text-decoration: none; color: #2D2D2D; font-weight: 500; font-size: 0.95rem; }
     .nav-links a:hover { color: #C59B27; }
 
     /* Hero */
-    .hero { text-align: center; padding: 80px 6% 70px; background: linear-gradient(180deg, #FFFDF9 0%, #F2ECE1 100%); border-bottom: 1px solid #EAE0D5; }
-    .badge { display: inline-block; padding: 6px 16px; border: 1.5px solid #C59B27; border-radius: 50px; color: #4A0E1C; font-size: 0.85rem; font-weight: 600; margin-bottom: 18px; background: #FFFFFF; }
-    .hero h1 { font-size: 2.6rem; margin-bottom: 14px; }
-    .hero p { max-width: 620px; margin: 0 auto 28px; color: #555; font-size: 1.05rem; }
-    .btn { display: inline-block; padding: 13px 28px; background: #4A0E1C; color: #FFFFFF; text-decoration: none; border-radius: 8px; font-weight: 600; margin: 6px; transition: 0.2s; }
+    .hero { text-align: center; padding: 60px 6% 65px; background: linear-gradient(180deg, #FFFDF9 0%, #F2ECE1 100%); border-bottom: 1px solid #EAE0D5; }
+    .hero-logo { width: 190px; max-width: 75%; border-radius: 16px; border: 2px solid #C59B27; box-shadow: 0 8px 24px rgba(74, 14, 28, 0.1); margin-bottom: 20px; }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 10px; }
+    .hero p { max-width: 600px; margin: 0 auto 26px; color: #555; font-size: 1.05rem; }
+    .btn { display: inline-block; padding: 12px 26px; background: #4A0E1C; color: #FFFFFF; text-decoration: none; border-radius: 8px; font-weight: 600; margin: 6px; transition: 0.2s; }
     .btn:hover { background: #681629; }
     .btn-outline { background: #FFFFFF; color: #4A0E1C; border: 1.5px solid #4A0E1C; }
 
     /* Sections */
     section { padding: 65px 6%; max-width: 1150px; margin: auto; }
-    .section-title { text-align: center; font-size: 2rem; margin-bottom: 10px; }
-    .section-sub { text-align: center; color: #666; margin-bottom: 42px; }
+    .section-title { text-align: center; font-size: 2rem; margin-bottom: 8px; }
+    .section-sub { text-align: center; color: #666; margin-bottom: 40px; }
 
-    /* Cards Grid */
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 24px; }
-    .card { background: #FFFFFF; padding: 28px; border-radius: 14px; border: 1px solid #EAE0D5; box-shadow: 0 4px 16px rgba(0,0,0,0.03); }
-    .card h3 { font-size: 1.3rem; margin-bottom: 10px; }
-    .card p { color: #555; font-size: 0.95rem; margin-bottom: 12px; }
-    .card ul { padding-left: 18px; color: #444; font-size: 0.9rem; }
-    .card ul li { margin-bottom: 6px; }
-    .tag { display: inline-block; background: #FDF6E2; color: #9A7411; font-size: 0.75rem; font-weight: 600; padding: 4px 10px; border-radius: 6px; margin-bottom: 10px; border: 1px solid #EBD79C; }
+    /* Services Grid */
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px; }
+    .card { background: #FFFFFF; padding: 26px; border-radius: 14px; border: 1px solid #EAE0D5; box-shadow: 0 4px 16px rgba(0,0,0,0.03); }
+    .card h3 { font-size: 1.25rem; margin-bottom: 8px; }
+    .card p { color: #555; font-size: 0.94rem; }
+    .tag { display: inline-block; background: #FDF6E2; color: #9A7411; font-size: 0.75rem; font-weight: 600; padding: 3px 10px; border-radius: 6px; margin-bottom: 8px; border: 1px solid #EBD79C; }
+
+    /* Portfolio Gallery */
+    .portfolio-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+    .work-card { background: #FFFFFF; border-radius: 14px; overflow: hidden; border: 1px solid #EAE0D5; box-shadow: 0 4px 16px rgba(0,0,0,0.04); }
+    .work-card img { width: 100%; height: 240px; object-fit: cover; display: block; border-bottom: 1px solid #EAE0D5; }
+    .work-info { padding: 18px 20px; }
+    .work-info span { font-size: 0.78rem; font-weight: 600; color: #9A7411; text-transform: uppercase; letter-spacing: 0.5px; }
+    .work-info h3 { font-size: 1.15rem; margin-top: 4px; }
 
     /* About */
-    .about-box { background: #FFFFFF; padding: 36px; border-radius: 16px; border: 1px solid #EAE0D5; }
-    .about-box p { margin-bottom: 14px; color: #444; }
+    .about-box { background: #FFFFFF; padding: 34px; border-radius: 16px; border: 1px solid #EAE0D5; }
+    .about-box p { margin-bottom: 12px; color: #444; }
 
     /* Contact & Footer */
-    .contact { text-align: center; background: #4A0E1C; color: #FFFFFF; border-radius: 18px; padding: 55px 6%; margin-bottom: 50px; }
-    .contact h2 { color: #FFFFFF; margin-bottom: 12px; }
+    .contact { text-align: center; background: #4A0E1C; color: #FFFFFF; border-radius: 18px; padding: 50px 6%; }
+    .contact h2 { color: #FFFFFF; margin-bottom: 10px; }
     .contact p { color: #F2ECE1; margin-bottom: 24px; }
     .contact .btn { background: #C59B27; color: #2D0911; }
-    footer { text-align: center; padding: 24px; color: #666; font-size: 0.9rem; border-top: 1px solid #EAE0D5; }
-
-    /* Floating WhatsApp */
-    .wa-float { position: fixed; bottom: 22px; right: 22px; background: #25D366; color: #FFFFFF; padding: 13px 20px; border-radius: 50px; text-decoration: none; font-weight: 600; box-shadow: 0 6px 18px rgba(0,0,0,0.18); z-index: 200; font-size: 0.95rem; }
+    footer { text-align: center; padding: 24px; color: #666; font-size: 0.9rem; border-top: 1px solid #EAE0D5; margin-top: 40px; }
 
     @media (max-width: 650px) {
       .hero h1 { font-size: 2rem; }
@@ -64,18 +67,19 @@
   <nav>
     <a href="#" class="brand">Kowsi Creative Studio</a>
     <div class="nav-links">
-      <a href="#about">About</a>
       <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </div>
   </nav>
 
   <div class="hero">
-    <div class="badge">Creative Designs • Unique Ideas • Rajapalayam</div>
+    <img src="logo.png" alt="Kowsi Creative Studio Logo" class="hero-logo" />
     <h1>Kowsi Creative Studio</h1>
-    <p>Helping brands, sweet shops, and businesses stand out with custom packaging, logos, invitations, book covers, and creative branding.</p>
-    <a href="https://wa.me" target="_blank" class="btn">Chat on WhatsApp</a>
-    <a href="#services" class="btn btn-outline">Explore Services</a>
+    <p>Creative Ideas. Beautiful Designs. Custom packaging, logos, invitations, menus, presentations, and coloring books crafted for your brand.</p>
+    <a href="#portfolio" class="btn">View Sample Works</a>
+    <a href="#contact" class="btn btn-outline">Get in Touch</a>
   </div>
 
   <section id="services">
@@ -84,86 +88,95 @@
     <div class="grid">
       <div class="card">
         <span class="tag">Featured</span>
-        <h3>Packaging & Label Design</h3>
-        <p>Make your products stand out on the shelf and during festive seasons with custom packaging.</p>
-        <ul>
-          <li>Sweet & Bakery Box Designs (Regular & Festive)</li>
-          <li>Product Labels & Jar Stickers</li>
-          <li>Gift Boxes & Custom Pouches</li>
-          <li>Print-Ready Files + 3D Mockup Previews</li>
-        </ul>
+        <h3>Packaging Box Design</h3>
+        <p>Custom sweet boxes, festive editions, and product labels designed to stand out on the shelf.</p>
       </div>
       <div class="card">
-        <h3>Logo & Brand Identity</h3>
-        <p>Memorable, clean, and timeless logos tailored to reflect your business values and heritage.</p>
-        <ul>
-          <li>Custom Brand Logos</li>
-          <li>Color Palette & Typography Guide</li>
-          <li>Social Media Profile Branding</li>
-        </ul>
+        <h3>Logo Design</h3>
+        <p>Clean, memorable brand logos and identity designs tailored for businesses and startups.</p>
       </div>
       <div class="card">
-        <h3>Wedding & Event Invitations</h3>
-        <p>Traditional and modern digital & print invitations crafted for your special occasions.</p>
-        <ul>
-          <li>Wedding & Engagement E-Invites</li>
-          <li>Housewarming & Birthday Cards</li>
-          <li>Festive & Corporate Event Invites</li>
-        </ul>
+        <h3>Invitation Design</h3>
+        <p>Elegant digital and printable invitations for weddings, birthdays, and special celebrations.</p>
       </div>
       <div class="card">
-        <h3>Book Covers & Coloring Books</h3>
-        <p>Eye-catching covers and custom illustrations for authors and publishers.</p>
-        <ul>
-          <li>E-Book & Paperback Covers</li>
-          <li>Children's Coloring & Activity Books</li>
-          <li>Custom Doodle & Line Art</li>
-        </ul>
+        <h3>Menu Design</h3>
+        <p>Attractive, easy-to-read menu cards for restaurants, cafes, bakeries, and food brands.</p>
       </div>
       <div class="card">
-        <h3>Menus & Presentations</h3>
-        <p>Clean, structured layouts that communicate your offerings clearly.</p>
-        <ul>
-          <li>Restaurant & Cafe Menu Cards</li>
-          <li>Business Pitch Decks & Presentations</li>
-          <li>Brochures & Flyers</li>
-        </ul>
+        <h3>Presentation Design</h3>
+        <p>Structured, visually engaging pitch decks and educational or business presentations.</p>
       </div>
       <div class="card">
-        <h3>Social Media Design</h3>
-        <p>Scroll-stopping posts and festive creatives to grow your online presence.</p>
-        <ul>
-          <li>Instagram Posts & Carousels</li>
-          <li>Festive Offer Banners</li>
-          <li>Story Highlights & Templates</li>
-        </ul>
+        <h3>Activity & Coloring Books</h3>
+        <p>Creative storybooks, children's coloring pages, and custom illustrations.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <h2 class="section-title">Sample Works</h2>
+    <p class="section-sub">A glimpse into our recent creative projects.</p>
+    <div class="portfolio-grid">
+      <div class="work-card">
+        <img src="work-packaging.png" alt="Packaging Sweet Box Design" />
+        <div class="work-info">
+          <span>Packaging Box Design</span>
+          <h3>Festive Sweet Box Concept</h3>
+        </div>
+      </div>
+      <div class="work-card">
+        <img src="work-invitation.png" alt="Birthday Invitation Sample Design" />
+        <div class="work-info">
+          <span>Invitation Design</span>
+          <h3>Birthday Celebration E-Invite</h3>
+        </div>
+      </div>
+      <div class="work-card">
+        <img src="work-logo.png" alt="Sweet Crumbs Bakery Logo Design" />
+        <div class="work-info">
+          <span>Logo Design</span>
+          <h3>Sweet Crumbs Homemade Bakery</h3>
+        </div>
+      </div>
+      <div class="work-card">
+        <img src="work-presentation.png" alt="Consumer Behaviour Presentation Design" />
+        <div class="work-info">
+          <span>Presentation Design</span>
+          <h3>Consumer Behaviour Deck</h3>
+        </div>
+      </div>
+      <div class="work-card">
+        <img src="work-book.png" alt="Activity Coloring Book Cover" />
+        <div class="work-info">
+          <span>Activity & Story Book</span>
+          <h3>The Little Elephant Big Heart</h3>
+        </div>
       </div>
     </div>
   </section>
 
   <section id="about">
     <h2 class="section-title">About the Studio</h2>
-    <p class="section-sub">Founded by Kowshiga in Rajapalayam</p>
+    <p class="section-sub">Founded by Kowshiga</p>
     <div class="about-box">
-      <p><strong>Welcome to Kowsi Creative Studio!</strong> We are a creative design studio focused on crafting clean, eye-catching, and meaningful designs for growing brands and businesses.</p>
-      <p>Whether you need festive sweet box packaging, a brand-new logo, custom invitations, or book illustrations, every project is created with attention to detail, fast turnaround, and print-ready precision.</p>
+      <p><strong>Welcome to Kowsi Creative Studio!</strong> We focus on crafting clean, eye-catching, and meaningful designs for growing brands, local businesses, and individuals.</p>
+      <p>From festive sweet box packaging and brand logos to custom invitations, menus, and children's coloring books, every design is created with care and attention to detail.</p>
     </div>
   </section>
 
   <section id="contact">
     <div class="contact">
-      <h2>Let's Work Together</h2>
-      <p>Have a packaging, logo, or design project in mind? Reach out directly on WhatsApp or Instagram.</p>
-      <a href="https://wa.me" target="_blank" class="btn">WhatsApp: +91 63693 76604</a>
-      <a href="https://instagram.com" target="_blank" class="btn btn-outline">Instagram: @kowsi_creative_studio07</a>
+      <h2>Let's Create Together</h2>
+      <p>Looking for custom packaging, logos, invitations, or presentations? Reach out via Instagram or Email.</p>
+      <a href="https://instagram.com" target="_blank" class="btn">Instagram: @kowsi_creative_studio07</a>
+      <a href="mailto:sivaramkowshiga2000@gmail.com" class="btn btn-outline">Email: sivaramkowshiga2000@gmail.com</a>
     </div>
   </section>
 
   <footer>
-    © 2026 Kowsi Creative Studio • Designed by Kowshiga • sivaramkowshiga2000@gmail.com
+    © 2026 Kowsi Creative Studio • Designed by Kowshiga
   </footer>
-
-  <a href="https://wa.me" target="_blank" class="wa-float">💬 WhatsApp Me</a>
 
 </body>
 </html>
